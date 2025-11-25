@@ -79,7 +79,7 @@ Here is fresh web content:
 
 Return ONLY this format — no intro, no extra text:
 
-**Latest News: {query} – November 24, 2025**
+**Latest News: {query} – Today's Date**
 
 • Key point 1 (source.com)
 • Key point 2 (source.com)
