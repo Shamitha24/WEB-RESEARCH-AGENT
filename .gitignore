@@ -1,0 +1,16 @@
+# Virtual environments
+venv/
+venv_py312/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Real secrets
+.env
+
+# Mac junk
+.DS_Store
+Thumbs.db
